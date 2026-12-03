@@ -1,0 +1,1524 @@
+/* ==========================================================================
+   RT Refrigeração Trindade — Identidade Visual Industrial Premium
+   Layout enxuto, visual-first e fiel às referências da marca
+   ========================================================================== */
+
+:root {
+  --navy-950: #040e21;
+  --navy-900: #071938;
+  --navy-800: #0c2654;
+  --blue-700: #0047ab;
+  --blue-600: #0062e6;
+  --blue-500: #1682ff;
+  --blue-400: #38bdf8;
+  --ice-50: #f4f8fd;
+  --ice-100: #e8f2fc;
+
+  --white: #ffffff;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-800: #1e293b;
+
+  /* Verde exclusivo para WhatsApp */
+  --wa-500: #22c55e;
+  --wa-600: #16a34a;
+  --wa-700: #15803d;
+
+  --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 10px rgba(4, 14, 33, 0.06);
+  --shadow-md: 0 12px 30px rgba(4, 14, 33, 0.1);
+  --shadow-lg: 0 18px 44px rgba(4, 14, 33, 0.16);
+  --shadow-wa: 0 8px 22px rgba(22, 163, 74, 0.34);
+
+  --container: 1180px;
+  --header-h: 74px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 16px);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--slate-600);
+  background-color: var(--white);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue-400);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 2000;
+  background: var(--navy-900);
+  color: var(--white);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 14px;
+}
+
+.container {
+  width: min(100% - 32px, var(--container));
+  margin-inline: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  color: var(--navy-900);
+  margin: 0;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.kicker {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--blue-600);
+  margin-bottom: 8px;
+}
+
+.kicker--light {
+  color: var(--blue-400);
+}
+
+.section-title {
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.section-lead {
+  font-size: 0.98rem;
+  color: var(--slate-600);
+  margin: 0;
+  max-width: 580px;
+}
+
+.band {
+  padding: clamp(48px, 6vw, 72px) 0;
+}
+
+.band--ice {
+  background-color: var(--ice-50);
+}
+
+.band--navy {
+  background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 60%, var(--navy-800) 100%);
+  color: #cbd5e1;
+}
+
+.band--navy h2,
+.band--navy h3,
+.band--navy h4 {
+  color: var(--white);
+}
+
+/* ==========================================================================
+   Botões
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 24px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform 0.22s var(--ease), background-color 0.22s ease,
+    box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn--wa {
+  background-color: var(--wa-600);
+  color: var(--white);
+  box-shadow: var(--shadow-wa);
+}
+
+.btn--wa:hover {
+  background-color: var(--wa-700);
+}
+
+.btn--primary {
+  background-color: var(--blue-600);
+  color: var(--white);
+}
+
+.btn--primary:hover {
+  background-color: var(--blue-700);
+}
+
+.btn--outline-light {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.36);
+}
+
+.btn--outline-light:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: var(--white);
+}
+
+.btn--outline-dark {
+  background: transparent;
+  color: var(--navy-900);
+  border-color: var(--slate-300);
+}
+
+.btn--outline-dark:hover {
+  border-color: var(--navy-900);
+}
+
+.btn--sm {
+  padding: 10px 18px;
+  font-size: 0.84rem;
+}
+
+/* ==========================================================================
+   Cabeçalho integrado sobre o Hero (igual às referências)
+   ========================================================================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: linear-gradient(to bottom, rgba(4, 14, 33, 0.88), rgba(4, 14, 33, 0.25));
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header.is-scrolled {
+  background: rgba(4, 14, 33, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.28);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-h);
+  gap: 20px;
+}
+
+.brand img {
+  height: 44px;
+  width: auto;
+}
+
+.nav {
+  display: none;
+  align-items: center;
+  gap: 26px;
+}
+
+.nav__link {
+  color: #e2e8f0;
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 6px 0;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav__link:hover {
+  color: var(--white);
+}
+
+.nav__link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--blue-400);
+  transition: width 0.22s var(--ease);
+}
+
+.nav__link:hover::after {
+  width: 100%;
+}
+
+.header__cta {
+  display: none;
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--white);
+  cursor: pointer;
+}
+
+/* Menu Mobile */
+.mobile-nav {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background: rgba(4, 14, 33, 0.72);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.mobile-nav.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobile-nav__panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(84vw, 320px);
+  height: 100%;
+  background: var(--navy-900);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transform: translateX(100%);
+  transition: transform 0.28s var(--ease);
+}
+
+.mobile-nav.is-open .mobile-nav__panel {
+  transform: translateX(0);
+}
+
+.mobile-nav__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-nav__head img {
+  height: 36px;
+}
+
+.mobile-nav__close {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mobile-nav__links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobile-nav__links a {
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 11px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.mobile-nav__links a:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.mobile-nav__footer {
+  margin-top: auto;
+}
+
+.mobile-nav__footer .btn {
+  width: 100%;
+}
+
+/* ==========================================================================
+   1. Hero Widescreen com Carrossel (Fiel às referências)
+   ========================================================================== */
+.hero {
+  position: relative;
+  min-height: clamp(540px, 82vh, 680px);
+  display: flex;
+  align-items: center;
+  background: var(--navy-950);
+  color: var(--white);
+  overflow: hidden;
+  padding-top: var(--header-h);
+}
+
+.hero__slides {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.85s ease;
+}
+
+.hero__slide.is-active {
+  opacity: 1;
+}
+
+.hero__slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    94deg,
+    rgba(4, 14, 33, 0.94) 0%,
+    rgba(7, 25, 56, 0.82) 46%,
+    rgba(7, 25, 56, 0.28) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  padding: 44px 0 74px;
+  max-width: 630px;
+}
+
+.hero__title {
+  color: var(--white);
+  font-size: clamp(2.1rem, 4.6vw, 3.45rem);
+  font-weight: 800;
+  line-height: 1.06;
+  margin-bottom: 16px;
+}
+
+.hero__title-accent {
+  color: var(--blue-400);
+  display: block;
+}
+
+.hero__subtitle {
+  font-size: clamp(0.98rem, 1.35vw, 1.12rem);
+  color: #dbeafe;
+  margin: 0 0 26px;
+  max-width: 520px;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.hero__pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 26px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.hero__pillar {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.hero__pillar svg {
+  width: 18px;
+  height: 18px;
+  color: var(--blue-400);
+  flex-shrink: 0;
+}
+
+.hero__controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  z-index: 3;
+}
+
+.hero__controls-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hero__caption {
+  font-size: 0.78rem;
+  color: rgba(226, 232, 240, 0.86);
+  background: rgba(4, 14, 33, 0.58);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.hero__nav-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero__dots {
+  display: flex;
+  gap: 7px;
+}
+
+.hero__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 99px;
+  border: 0;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.36);
+  cursor: pointer;
+  transition: width 0.25s var(--ease), background-color 0.2s ease;
+}
+
+.hero__dot.is-active {
+  width: 26px;
+  background: var(--blue-400);
+}
+
+.hero__arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(4, 14, 33, 0.55);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.hero__arrow:hover {
+  background: var(--blue-600);
+  border-color: var(--blue-400);
+}
+
+/* ==========================================================================
+   2. Nossos Serviços — 3 Cards com selo azul + Painel Interativo de Detalhes
+   ========================================================================== */
+.services-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.service-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.service-card {
+  background: var(--white);
+  border: 1.5px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.28s var(--ease), box-shadow 0.28s ease, border-color 0.22s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.service-card.is-selected {
+  border-color: var(--blue-600);
+  box-shadow: 0 12px 30px rgba(0, 98, 230, 0.14);
+}
+
+.service-card__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--navy-900);
+}
+
+.service-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease);
+}
+
+.service-card:hover .service-card__media img {
+  transform: scale(1.04);
+}
+
+/* Selo circular azul royal sobrepondo a borda da foto (marca registrada das referências) */
+.service-card__badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--blue-600);
+  color: var(--white);
+  border: 4px solid var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: -24px 0 0 20px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0, 98, 230, 0.3);
+}
+
+.service-card__badge svg {
+  width: 21px;
+  height: 21px;
+}
+
+.service-card__body {
+  padding: 12px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.service-card__title {
+  font-size: 1.18rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.service-card__text {
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+  color: var(--slate-600);
+  flex: 1;
+}
+
+.service-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.service-card__more {
+  font-family: var(--font-heading);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--blue-600);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Painel Técnico Interativo (evita 3 seções gigantes repetitivas) */
+.service-detail-box {
+  margin-top: 26px;
+  background: var(--ice-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  padding: clamp(22px, 3.5vw, 34px);
+}
+
+.service-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--slate-200);
+}
+
+.service-tab {
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--slate-300);
+  background: var(--white);
+  color: var(--navy-900);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.service-tab.is-active {
+  background: var(--navy-900);
+  color: var(--white);
+  border-color: var(--navy-900);
+}
+
+.service-panel {
+  display: none;
+}
+
+.service-panel.is-active {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.steps-compact {
+  list-style: none;
+  margin: 16px 0 22px;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.steps-compact li {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.steps-compact__num {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--navy-900);
+  color: var(--blue-400);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.82rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.steps-compact strong {
+  color: var(--navy-900);
+  display: block;
+  font-size: 0.95rem;
+}
+
+.steps-compact span {
+  font-size: 0.89rem;
+  color: var(--slate-600);
+}
+
+.maint-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.maint-mini {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.maint-mini h4 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.maint-mini p {
+  margin: 0 0 12px;
+  font-size: 0.88rem;
+}
+
+.tags-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 20px;
+}
+
+.tags-inline span {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  color: var(--navy-900);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+}
+
+.detail-photo {
+  margin: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--navy-900);
+  box-shadow: var(--shadow-md);
+}
+
+.detail-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.detail-photo figcaption {
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  background: var(--navy-900);
+}
+
+/* ==========================================================================
+   3. Faixa Sobre & Atendimento Nacional (Foto + Mapa do Brasil, igual refs #3/#4/#5)
+   ========================================================================== */
+.national-banner {
+  background: linear-gradient(110deg, var(--navy-950) 0%, var(--navy-900) 58%, #0d3270 100%);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.national-banner__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+}
+
+.national-banner__photo {
+  position: relative;
+  min-height: 260px;
+  background: var(--navy-950);
+}
+
+.national-banner__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.national-banner__photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(4, 14, 33, 0.85), rgba(4, 14, 33, 0.12));
+}
+
+.national-banner__body {
+  padding: clamp(36px, 5vw, 56px) clamp(20px, 4vw, 48px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.national-banner__copy h2 {
+  color: var(--white);
+  font-size: clamp(1.6rem, 2.7vw, 2.15rem);
+  margin-bottom: 12px;
+}
+
+.national-banner__copy p {
+  color: #dbeafe;
+  margin: 0 0 18px;
+  font-size: 0.95rem;
+}
+
+.national-checks {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.national-checks li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.92rem;
+  color: #f1f5f9;
+}
+
+.national-checks svg {
+  width: 17px;
+  height: 17px;
+  color: var(--blue-400);
+  flex-shrink: 0;
+}
+
+.brazil-map {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.brazil-map svg {
+  width: min(100%, 230px);
+  height: auto;
+  filter: drop-shadow(0 10px 26px rgba(14, 165, 233, 0.35));
+}
+
+.brazil-map span {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #bae6fd;
+}
+
+/* ==========================================================================
+   4. Portfólio — Carrossel Limpo de Fotos Reais (igual refs #2/#3/#4/#5)
+   ========================================================================== */
+.portfolio-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.portfolio-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--slate-300);
+  background: var(--white);
+  color: var(--navy-900);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.icon-btn:hover {
+  background: var(--navy-900);
+  color: var(--white);
+  border-color: var(--navy-900);
+}
+
+.portfolio-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+}
+
+.portfolio-item {
+  flex: 0 0 min(78vw, 290px);
+  scroll-snap-align: start;
+  margin: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--navy-900);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s var(--ease);
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.06);
+}
+
+.portfolio-item figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 14px 12px;
+  background: linear-gradient(to top, rgba(4, 14, 33, 0.9), transparent);
+  color: var(--white);
+}
+
+.portfolio-item__title {
+  display: block;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.portfolio-item__sub {
+  display: block;
+  font-size: 0.78rem;
+  color: #cbd5e1;
+}
+
+.portfolio-disclaimer {
+  margin: 14px 0 0;
+  font-size: 0.82rem;
+  color: var(--slate-500);
+}
+
+/* ==========================================================================
+   5. Como Funciona — Faixa Horizontal Compacta em 3 Passos (igual refs #2/#3/#4)
+   ========================================================================== */
+.how-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.how-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.how-step__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--blue-600);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.how-step h3 {
+  font-size: 1.02rem;
+  margin-bottom: 4px;
+}
+
+.how-step p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #cbd5e1;
+}
+
+/* ==========================================================================
+   6. FAQ + Formulário Curto de Orçamento lado a lado (igual refs #3/#4)
+   ========================================================================== */
+.closing-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.faq-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.faq-item.is-open {
+  border-color: var(--blue-600);
+}
+
+.faq-trigger {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--navy-900);
+  cursor: pointer;
+}
+
+.faq-trigger svg {
+  width: 18px;
+  height: 18px;
+  color: var(--blue-600);
+  flex-shrink: 0;
+  transition: transform 0.22s var(--ease);
+}
+
+.faq-item.is-open .faq-trigger svg {
+  transform: rotate(45deg);
+}
+
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.26s var(--ease);
+}
+
+.faq-item.is-open .faq-panel {
+  grid-template-rows: 1fr;
+}
+
+.faq-panel__inner {
+  overflow: hidden;
+}
+
+.faq-panel__inner p {
+  margin: 0;
+  padding: 0 18px 15px;
+  font-size: 0.89rem;
+  color: var(--slate-600);
+}
+
+/* Card de Orçamento Rápido (azul-marinho igual refs #3/#4) */
+.quote-card {
+  background: linear-gradient(145deg, var(--navy-900) 0%, var(--navy-800) 100%);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 3.5vw, 32px);
+  box-shadow: var(--shadow-lg);
+}
+
+.quote-card h2 {
+  color: var(--white);
+  font-size: 1.55rem;
+  margin-bottom: 6px;
+}
+
+.quote-card__sub {
+  margin: 0 0 20px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  font-size: 0.92rem;
+}
+
+.field select option {
+  color: var(--navy-900);
+  background: var(--white);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #94a3b8;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--blue-400);
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.field textarea {
+  min-height: 76px;
+  resize: vertical;
+}
+
+.field__error {
+  font-size: 0.78rem;
+  color: #fca5a5;
+  min-height: 15px;
+}
+
+.form-note {
+  margin: 10px 0 0;
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+
+/* ==========================================================================
+   Rodapé Enxuto & Botão Flutuante
+   ========================================================================== */
+.footer {
+  background: var(--navy-950);
+  color: #94a3b8;
+  padding: 34px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer__brand img {
+  height: 38px;
+}
+
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 22px;
+  font-size: 0.88rem;
+}
+
+.footer__links a:hover {
+  color: var(--blue-400);
+}
+
+.wa-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 1200;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--wa-600);
+  color: var(--white);
+  border: 0;
+  border-radius: var(--radius-pill);
+  padding: 13px 16px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.88rem;
+  box-shadow: var(--shadow-wa);
+  cursor: pointer;
+  transition: transform 0.22s var(--ease), background-color 0.2s ease;
+}
+
+.wa-float:hover {
+  background: var(--wa-700);
+  transform: translateY(-2px);
+}
+
+.wa-float svg {
+  width: 22px;
+  height: 22px;
+}
+
+.wa-float__label {
+  display: none;
+}
+
+/* ==========================================================================
+   Modais (Lightbox & Pré-publicação WhatsApp)
+   ========================================================================== */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(4, 14, 33, 0.84);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.modal.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal__dialog {
+  background: var(--white);
+  color: var(--slate-800);
+  border-radius: var(--radius-lg);
+  width: min(100%, 520px);
+  padding: 26px;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal__dialog--lightbox {
+  background: var(--navy-950);
+  color: var(--white);
+  width: min(100%, 880px);
+  padding: 16px;
+}
+
+.modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--slate-200);
+  background: var(--white);
+  color: var(--navy-900);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.modal__dialog--lightbox .modal__close {
+  background: rgba(4, 14, 33, 0.8);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: var(--white);
+}
+
+.lightbox__img {
+  width: 100%;
+  max-height: 74vh;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  background: #020814;
+}
+
+.lightbox__caption {
+  margin: 12px 4px 2px;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+}
+
+.preview-msg {
+  background: var(--slate-100);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-size: 0.88rem;
+  white-space: pre-wrap;
+  margin: 12px 0 16px;
+}
+
+.modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ==========================================================================
+   Scroll Reveal
+   ========================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s var(--ease), transform 0.55s var(--ease);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .hero__slide,
+  .service-card,
+  .portfolio-item img,
+  .btn {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ==========================================================================
+   Breakpoints Responsivos
+   ========================================================================== */
+@media (min-width: 640px) {
+  .wa-float__label {
+    display: inline;
+  }
+
+  .form-grid--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .maint-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  .nav {
+    display: flex;
+  }
+
+  .header__cta {
+    display: inline-flex;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .service-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .service-panel.is-active {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+
+  .national-banner__grid {
+    grid-template-columns: 0.82fr 1.18fr;
+  }
+
+  .national-banner__photo::after {
+    background: linear-gradient(to right, rgba(4, 14, 33, 0.08) 55%, var(--navy-950) 100%);
+  }
+
+  .national-banner__body {
+    grid-template-columns: 1.25fr 0.75fr;
+  }
+
+  .how-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .closing-grid {
+    grid-template-columns: 1fr 1.05fr;
+  }
+}

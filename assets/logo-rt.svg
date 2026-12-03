@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" fill="none" role="img" aria-label="RT Refrigeração Trindade">
+  <!-- Snowflake crown above RT -->
+  <g stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Center vertical stem -->
+    <line x1="34" y1="6" x2="34" y2="25"/>
+    <polyline points="29,11 34,15 39,11"/>
+    <polyline points="27,16 34,21 41,16"/>
+    <!-- Left diagonal branch -->
+    <line x1="34" y1="25" x2="14" y2="12"/>
+    <polyline points="17,18 22,17 20,12"/>
+    <polyline points="22,22 27,21 26,16"/>
+    <!-- Right diagonal branch -->
+    <line x1="34" y1="25" x2="54" y2="12"/>
+    <polyline points="51,18 46,17 48,12"/>
+    <polyline points="46,22 41,21 42,16"/>
+    <!-- Lower left & right side spikes -->
+    <line x1="34" y1="25" x2="11" y2="23"/>
+    <line x1="34" y1="25" x2="57" y2="23"/>
+  </g>
+  <!-- Bold geometric RT monogram -->
+  <g fill="#ffffff">
+    <!-- R -->
+    <path d="M12 29 H29 C34.2 29 37.5 31.8 37.5 36.2 C37.5 39.5 35.6 41.8 32.5 42.7 L38.2 52 H30.8 L26.1 43.8 H19.2 V52 H12 V29 Z M19.2 34.4 V38.7 H27.4 C29.3 38.7 30.4 37.9 30.4 36.5 C30.4 35.1 29.3 34.4 27.4 34.4 H19.2 Z"/>
+    <!-- T -->
+    <path d="M39.5 29 H61 V34.8 H53.8 V52 H46.6 V34.8 H39.5 V29 Z"/>
+  </g>
+  <!-- Subtle accent divider -->
+  <rect x="72" y="13" width="1.5" height="38" rx="0.75" fill="#38bdf8" opacity="0.55"/>
+  <!-- Brand text -->
+  <text x="84" y="31" fill="#ffffff" font-family="Manrope, system-ui, -apple-system, sans-serif" font-weight="800" font-size="16.5" letter-spacing="1.6">REFRIGERAÇÃO</text>
+  <text x="84" y="49" fill="#38bdf8" font-family="Manrope, system-ui, -apple-system, sans-serif" font-weight="700" font-size="12.5" letter-spacing="4.2">TRINDADE</text>
+</svg>
