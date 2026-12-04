@@ -228,10 +228,13 @@
   const lightboxImg = document.getElementById("lightbox-img");
   const lightboxCaption = document.getElementById("lightbox-caption");
 
-  document.querySelectorAll(".portfolio-item").forEach((item) => {
+  document.querySelectorAll(".portfolio-item, .detail-photo[data-lightbox]").forEach((item) => {
     const openItem = () => {
       const img = item.querySelector("img");
-      const title = item.querySelector(".portfolio-item__title")?.textContent || "";
+      const title =
+        item.querySelector(".portfolio-item__title")?.textContent ||
+        item.querySelector("figcaption")?.textContent ||
+        "";
       const sub = item.querySelector(".portfolio-item__sub")?.textContent || "";
       if (img && lightboxImg) {
         lightboxImg.src = img.currentSrc || img.src;
@@ -301,7 +304,7 @@
   });
 
   /* ========================================================================
-     8.5 Abas e Cards Interativos de Serviços (Construção / Venda / Manutenção)
+     8.5 Abas e Cards Interativos de Serviços (Construção / Venda / Manutenção / Walk-in / Ilha)
      ======================================================================== */
   const serviceTabs = Array.from(document.querySelectorAll("[data-service-tab]"));
   const serviceCards = Array.from(document.querySelectorAll(".service-card[data-service-select]"));
@@ -309,6 +312,8 @@
     construcao: document.getElementById("panel-construcao"),
     venda: document.getElementById("panel-venda"),
     manutencao: document.getElementById("panel-manutencao"),
+    walkin: document.getElementById("panel-walkin"),
+    ilha: document.getElementById("panel-ilha"),
   };
 
   function activateService(key, shouldScroll) {

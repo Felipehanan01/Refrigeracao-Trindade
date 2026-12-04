@@ -9,11 +9,13 @@
  * Enquanto permanecer vazio, nenhum número fictício será aberto; o site exibirá
  * um aviso de pré-publicação com a mensagem pronta para conferência.
  */
-const RT_WHATSAPP = "";
+const RT_WHATSAPP = "5562981644580";
+const RT_INSTAGRAM =
+  "https://www.instagram.com/refrigeracaotrindade_gil?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==";
 
 const RT_MESSAGES = {
   geral:
-    "Olá! Vim pelo site da RT Refrigeração Trindade e gostaria de solicitar um orçamento para câmara frigorífica.",
+    "Olá! Vim pelo site da RT Refrigeração Trindade e gostaria de solicitar um orçamento para refrigeração comercial ou industrial.",
   construcao:
     "Olá! Tenho interesse na construção e montagem de uma câmara frigorífica sob medida. Gostaria de conversar sobre as etapas e o orçamento.",
   venda:
@@ -24,6 +26,10 @@ const RT_MESSAGES = {
     "Olá! Gostaria de solicitar informações sobre manutenção preventiva para câmara frigorífica.",
   manutencao_corretiva:
     "Olá! Preciso de avaliação para manutenção corretiva em uma câmara frigorífica.",
+  walk_in_cooler:
+    "Olá! Tenho interesse em um Walk-in Cooler (câmara expositora com portas de vidro) para o meu estabelecimento. Gostaria de solicitar um orçamento.",
+  ilha_congelados:
+    "Olá! Tenho interesse em Ilha de Congelados para o meu negócio. Gostaria de conhecer os modelos disponíveis e solicitar um orçamento.",
   regiao:
-    "Olá! Vi que a RT Refrigeração Trindade atende em todo o Brasil e gostaria de consultar as condições de atendimento para a minha região.",
+    "Olá! Vi que a RT Refrigeração Trindade atende em todo o território nacional e gostaria de consultar as condições de atendimento para a minha região.",
 };
