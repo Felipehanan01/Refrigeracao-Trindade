@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://refrigeracaotrindade.com.br/sitemap.xml
+Sitemap: https://refrigeracaotrindade.com/sitemap.xml

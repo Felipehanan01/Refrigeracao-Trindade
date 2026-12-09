@@ -6,8 +6,8 @@ RewriteEngine On
 
 # Forçar HTTPS e redirecionar www para domínio canônico (evita conteúdo duplicado no Google)
 RewriteCond %{HTTPS} !=on [OR]
-RewriteCond %{HTTP_HOST} ^www\.refrigeracaotrindade\.com\.br$ [NC]
-RewriteRule ^(.*)$ https://refrigeracaotrindade.com.br/$1 [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.refrigeracaotrindade\.com$ [NC]
+RewriteRule ^(.*)$ https://refrigeracaotrindade.com/$1 [L,R=301]
 
 # Página inicial padrão
 DirectoryIndex index.html

@@ -2,24 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://refrigeracaotrindade.com.br/</loc>
+    <loc>https://refrigeracaotrindade.com/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://refrigeracaotrindade.com.br/assets/hero-camara-industrial.webp</image:loc>
+      <image:loc>https://refrigeracaotrindade.com/assets/hero-camara-industrial.webp</image:loc>
       <image:title>Câmara Frigorífica Industrial — RT Refrigeração Trindade</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://refrigeracaotrindade.com.br/assets/walk-in-cooler-expositor.webp</image:loc>
+      <image:loc>https://refrigeracaotrindade.com/assets/walk-in-cooler-expositor.webp</image:loc>
       <image:title>Walk-in Cooler Expositor com Portas de Vidro</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://refrigeracaotrindade.com.br/assets/ilha-congelados-supermercado.webp</image:loc>
+      <image:loc>https://refrigeracaotrindade.com/assets/ilha-congelados-supermercado.webp</image:loc>
       <image:title>Ilha de Congelados para Supermercados e Varejo</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://refrigeracaotrindade.com.br/assets/venda-camara-fria.webp</image:loc>
+      <image:loc>https://refrigeracaotrindade.com/assets/venda-camara-fria.webp</image:loc>
       <image:title>Venda de Câmaras Frigoríficas Sob Medida</image:title>
     </image:image>
   </url>
