@@ -1,0 +1,37 @@
+# ==============================================================================
+# RT Refrigeração Trindade — Configuração otimizada para Hostinger (LiteSpeed)
+# ==============================================================================
+
+RewriteEngine On
+
+# Forçar HTTPS e redirecionar www para domínio canônico (evita conteúdo duplicado no Google)
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.refrigeracaotrindade\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://refrigeracaotrindade.com.br/$1 [L,R=301]
+
+# Página inicial padrão
+DirectoryIndex index.html
+
+# Compressão GZIP para carregamento mais rápido (melhora nota no Google PageSpeed)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+# Cache de navegador para assets estáticos
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/html "access plus 1 hour"
+</IfModule>
+
+# Cabeçalhos básicos de segurança
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
