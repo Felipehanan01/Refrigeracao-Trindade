@@ -433,7 +433,8 @@ h4 {
   position: relative;
   min-height: clamp(540px, 82vh, 680px);
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  justify-content: center;
   background: var(--navy-950);
   color: var(--white);
   overflow: hidden;
@@ -479,8 +480,9 @@ h4 {
 .hero__content {
   position: relative;
   z-index: 2;
-  padding: 44px 0 74px;
+  padding: 40px 0 28px;
   max-width: 630px;
+  margin-block: auto;
 }
 
 .hero__title {
@@ -513,7 +515,7 @@ h4 {
 .hero__pillars {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px 26px;
+  gap: 14px 26px;
   padding-top: 20px;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
@@ -535,32 +537,34 @@ h4 {
 }
 
 .hero__controls {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 18px;
+  position: relative;
   z-index: 3;
+  width: 100%;
+  padding: 0 0 20px;
 }
 
 .hero__controls-inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px 14px;
 }
 
 .hero__caption {
   font-size: 0.78rem;
-  color: rgba(226, 232, 240, 0.86);
-  background: rgba(4, 14, 33, 0.58);
-  padding: 5px 12px;
-  border-radius: var(--radius-pill);
+  line-height: 1.35;
+  color: rgba(226, 232, 240, 0.88);
+  background: rgba(4, 14, 33, 0.62);
+  padding: 6px 12px;
+  border-radius: 12px;
 }
 
 .hero__nav-group {
   display: flex;
   align-items: center;
   gap: 10px;
+  margin-left: auto;
 }
 
 .hero__dots {
