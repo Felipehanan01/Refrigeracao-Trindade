@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b234d"/>
+      <stop offset="100%" stop-color="#040e21"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Snowflake crown -->
+  <g transform="translate(-2, 2)" stroke="#38bdf8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="34" y1="6" x2="34" y2="25"/>
+    <polyline points="29,11 34,15 39,11"/>
+    <polyline points="27,16 34,21 41,16"/>
+    <line x1="34" y1="25" x2="14" y2="12"/>
+    <polyline points="17,18 22,17 20,12"/>
+    <polyline points="22,22 27,21 26,16"/>
+    <line x1="34" y1="25" x2="54" y2="12"/>
+    <polyline points="51,18 46,17 48,12"/>
+    <polyline points="46,22 41,21 42,16"/>
+    <line x1="34" y1="25" x2="11" y2="23"/>
+    <line x1="34" y1="25" x2="57" y2="23"/>
+  </g>
+  <!-- Bold RT monogram -->
+  <g transform="translate(-4.5, 4)" fill="#ffffff">
+    <path d="M12 29 H29 C34.2 29 37.5 31.8 37.5 36.2 C37.5 39.5 35.6 41.8 32.5 42.7 L38.2 52 H30.8 L26.1 43.8 H19.2 V52 H12 V29 Z M19.2 34.4 V38.7 H27.4 C29.3 38.7 30.4 37.9 30.4 36.5 C30.4 35.1 29.3 34.4 27.4 34.4 H19.2 Z"/>
+    <path d="M39.5 29 H61 V34.8 H53.8 V52 H46.6 V34.8 H39.5 V29 Z"/>
+  </g>
+</svg>
